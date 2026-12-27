@@ -9,3 +9,5 @@ signing/
 *.jks
 *.keystore
 *.apk
+# Version à installer, publiée à la racine
+!/ListesNotes-*.apk

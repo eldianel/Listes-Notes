@@ -4,7 +4,7 @@ Application Android privée pour créer des listes à cocher et des mémos mis e
 Android 8 ou plus récent.
 
 ## Installer
-1. Copiez l'APK sur le téléphone et ouvrez-le.
+1. Sur le téléphone, téléchargez [ListesNotes-1.0.0.apk](https://github.com/eldianel/Listes-Notes/raw/main/ListesNotes-1.0.0.apk) et ouvrez-le.
 2. Android demande d'autoriser l'installation depuis cette source : acceptez.
 
 Les versions suivantes s'installent par-dessus sans perdre les notes, à condition d'être signées avec la même clé.
