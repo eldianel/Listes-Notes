@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.ListesNotes" parent="Theme.AppCompat.DayNight.NoActionBar" />
+    <color name="launcher_background">#1F6F78</color>
+</resources>

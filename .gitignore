@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+# Clé de signature : ne jamais la publier
+signing/
+*.jks
+*.keystore
+*.apk
